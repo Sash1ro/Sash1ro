@@ -1,5 +1,4 @@
-<h1 align="center">Hi, I'm Mattéo</h1>
-<h3 align="center">Aspiring developer, learning something new every day</h3>
+<h1 align="center">Hi, I'm Sash1ro</h1>
 
 ## About me
 
@@ -8,9 +7,9 @@
 - Currently learning: Rust
 - Goal: become a professional developer and work on projects that make a difference
 - Based in France 🇫🇷
+- Real Name : Mattéo
 
-## Tech
-
+## Things i know
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
