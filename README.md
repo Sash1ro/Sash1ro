@@ -13,7 +13,7 @@
 
 Learning Rust &nbsp;/&nbsp; Building small learning projects &nbsp;/&nbsp; Based in France
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,rust,git,docker&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,qml,python,rust,git,docker&theme=dark" alt="Tech stack" />
 
 [![GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Sash1ro&layout=compact&hide_border=true&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
 
