@@ -10,9 +10,9 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matteoplancher@icloud.com)
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sash1ro.fr)
 
-<sub>Learning Rust &nbsp;/&nbsp; Building small learning projects &nbsp;/&nbsp; Based in France</sub>
+Learning Rust &nbsp;/&nbsp; Building small learning projects &nbsp;/&nbsp; Based in France
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,rust,git&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,rust,git,docker&theme=dark" alt="Tech stack" />
 
 [![GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Sash1ro&layout=compact&hide_border=true&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
 
