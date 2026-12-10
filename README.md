@@ -4,38 +4,16 @@
 
 <h1>Hi, I'm Sash1ro</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F7A41D&center=true&vCenter=true&width=480&lines=Aspiring+developer;Learning+something+new+every+day;El+Psy+Kongroo" alt="Typing animation" />
-
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F7A41D&center=true&vCenter=true&width=480&height=30&lines=Aspiring+developer;Learning+something+new+every+day;El+Psy+Kongroo" alt="Typing animation" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matt%C3%A9o-plancher-1b82813a0/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matteoplancher@icloud.com)
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sash1ro.fr)
 
+<sub>Learning Rust &nbsp;/&nbsp; Building small learning projects &nbsp;/&nbsp; Based in France</sub>
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,rust,git&theme=dark" alt="Tech stack" />
+
+[![GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Sash1ro&layout=compact&hide_border=true&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
+
 </div>
-
-<br />
-
-<h3 align="center">Currently</h3>
-
-<p align="center">
-  Learning Rust &nbsp;/&nbsp; Building small learning projects &nbsp;/&nbsp; Based in France
-</p>
-
-<br />
-
-<h3 align="center">Things I use</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,rust,git&theme=dark" alt="Tech stack" />
-</p>
-
-<br />
-
-<h3 align="center">Stats</h3>
-
-<div align="center">
-  
- [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Sash1ro&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
- 
- </div>
