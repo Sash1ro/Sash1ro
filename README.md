@@ -34,6 +34,8 @@
 
 <h3 align="center">Stats</h3>
 
-<p align="center">
+<div align="center">
   
- [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Sash1ro)](https://github.com/stats-organization/github-stats-extended)</p>
+ [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Sash1ro&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
+ 
+ </div>
