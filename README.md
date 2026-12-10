@@ -4,7 +4,7 @@
 
 <h1>Hi, I'm Sash1ro</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F7A41D&center=true&vCenter=true&width=480&height=30&lines=Aspiring+developer;Learning+something+new+every+day;El+Psy+Kongroo" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A66C2&center=true&vCenter=true&width=480&height=30&lines=Aspiring+developer;Learning+something+new+every+day;El+Psy+Kongroo" alt="Typing animation" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matt%C3%A9o-plancher-1b82813a0/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matteoplancher@icloud.com)
