@@ -6,8 +6,8 @@
 ## 🙋‍♂️ About me
 
 - 🎓 I'm currently learning software development and building my skills through personal projects
-- 🔭 I'm working on: **[your current project]**
-- 🌱 I'm learning: **[e.g. JavaScript, React, Python...]**
+- 🔭 I'm working on: some learning projects
+- 🌱 I'm learning: Rust
 - 🎯 My goal: become a professional developer and work on projects that make a difference
 - 🌍 Based in France 🇫🇷
 - 💬 Ask me about: **[your favorite topics]**
@@ -25,8 +25,8 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sash1ro&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sash1ro&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sashiro&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sashiro&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 
 ## 📫 Let's connect
